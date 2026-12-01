@@ -1,7 +1,8 @@
 # Emberfall Vale
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![Survival game](https://img.shields.io/badge/game-survival-green)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/5337631/survival-game-01/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/5337631/survival-game-01/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
 A lone forager survives in a pine-forest valley. Gather wood, stone, berries
 and fibre by daylight; craft a campfire, a torch, a lean-to shelter and log
@@ -46,7 +47,6 @@ Or: `python3 -m http.server --directory game 8080`.
 - `screenshots/` — four staged renders of the game's own code
   (`?shot=title|gather|build|night`)
 
-## Entered on make.fun
+---
 
-Entered in the [best survival game bounty](https://make.fun/bounty/best-survival-game-20261130-2200)
-on make.fun. Referral code: `jp8xc64w`.
+<sub>Entered on [make.fun](https://make.fun/?ref=jp8xc64w&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
